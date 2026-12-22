@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hola, soy David Bahillo
 
-<!--
-**DavidBahillo/DavidBahillo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador full stack en Palencia, España. **Busco incorporarme a una empresa** como desarrollador full stack, frontend o backend.
 
-Here are some ideas to get you started:
+De 2024 a 2026 he trabajado como freelance en remoto con 2beDigital, sobre todo en tiendas con Shopify y WordPress, junto a diseñadores y desarrolladores.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Proyectos
+- **[SaaS-O-Matic](https://github.com/DavidBahillo/saas-o-matic-challenge)**: simulador de presupuestos SaaS en 23 divisas. React, TypeScript, Express y SQLite. Prueba técnica desarrollada con especificaciones y agentes de IA dirigidos por mí.
+- **[Side Quest Supply](https://github.com/DavidBahillo/Ecommerce)**: tienda de demostración con Angular 20, NgRx Signals y Tailwind CSS. [Ver demo](https://ecommerce.davidbahillo.es/)
+- **[Carrión Motor](https://github.com/DavidBahillo/Motos)**: web y catálogo de un concesionario con Angular 20. [Ver demo](https://davidbahillo.github.io/Motos/)
+
+## Tecnologías
+- **Frontend:** Angular, Vue, TypeScript, JavaScript, HTML y CSS
+- **Backend:** Node.js, Java, Spring Boot y SQL
+- **CMS:** Shopify (Liquid) y WordPress
+
+## Contacto
+[davidbahillo.es](https://www.davidbahillo.es/) · [LinkedIn](https://www.linkedin.com/in/david-bahillo) · info@davidbahillo.es
